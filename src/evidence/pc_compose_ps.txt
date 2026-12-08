@@ -1,0 +1,4 @@
+NAME             IMAGE                        COMMAND                  SERVICE          CREATED          STATUS          PORTS
+grafana          grafana/grafana:latest       "/run.sh"                grafana          15 minutes ago   Up 15 minutes   127.0.0.1:3000->3000/tcp
+prometheus       prom/prometheus:latest       "/bin/prometheus --cΓÇª"   prometheus       15 minutes ago   Up 15 minutes   127.0.0.1:9090->9090/tcp
+subsidence-app   final-check-subsidence-app   "python app.py"          subsidence-app   15 minutes ago   Up 15 minutes   0.0.0.0:7860->7860/tcp, [::]:7860->7860/tcp, 127.0.0.1:8000->8000/tcp

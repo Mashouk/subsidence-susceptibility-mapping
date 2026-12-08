@@ -1,0 +1,20 @@
+# Build context is src/. The Dockerfile copies only what the app needs (main.py, app.py, prepare.py, metrics.py,
+# feedback.py, requirements.txt and two label files); this list keeps everything else out of the build context.
+**/__pycache__
+**/.ipynb_checkpoints
+.venv
+models
+feedback
+notebooks
+utils
+results
+evidence
+exports
+figures
+tests
+data/*.tif
+data/dwr_groundwater_sample.csv
+data/insar_points.zip
+data/insar_study_area.csv
+*.ipynb
+.env

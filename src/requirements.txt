@@ -1,0 +1,20 @@
+# Packages for the running system (main.py, app.py, prepare.py, metrics.py, feedback.py). Python 3.12. No TensorFlow needed.
+gradio==6.31.0
+scikit-learn==1.9.1
+pandas==3.1.1
+numpy==2.5.4
+matplotlib==3.11.2
+pyproj==3.8.0
+pillow==12.3.0
+joblib==1.6.0
+prometheus_client==0.16.0
+
+# Web packages that gradio installs, pinned to a combination that works together. On 4 Dec 2026 a fresh install
+# picked up opentelemetry-api 1.46.0, which breaks fastapi 0.165.1 (the app fails at start-up with HTTP 500).
+fastapi==0.165.1
+opentelemetry-api==1.45.3
+starlette==1.10.0
+uvicorn==0.55.0
+gradio_client==2.7.2
+pydantic==2.14.4
+httpx==0.29.0

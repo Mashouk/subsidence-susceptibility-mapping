@@ -1,12 +1,38 @@
-# Too large for the repository (see README)
-data/insar_points.zip
-data/insar_study_area.csv
-
-# Jupyter
-.ipynb_checkpoints/
+# --- Python ---
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
 
-# Gradio app: secrets and generated or user data
+# --- Secrets: never commit ---
 .env
-artifacts/
+*.env
+
+# --- Generated at run time ---
+# Trained by prepare.py on first run (about 5 s); see src/models/README.md
+src/models/*
+!src/models/README.md
+# The app's SQLite feedback database
 feedback/
+# Old name of src/models/
+artifacts/
+src/unit_check_results.csv
+
+# --- Raw data too large for the repository (see documentation/DATA_AND_EXPERIMENTS.md) ---
+src/data/insar_points.zip
+src/data/insar_study_area.csv
+src/data/insar_points/
+src/data/insar_displacement.tif
+
+# --- Demo video: hosted outside GitHub (see videos/README.md) ---
+videos/*.mp4
+videos/*.mov
+
+# --- OS and editor files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

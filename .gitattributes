@@ -1,3 +1,4 @@
 # Keep CSV bytes exactly as written so the SHA-256 checksums in README.md and data/label_build_log.json match after a clone.
+# (checksums: src/data/checksums.json, src/data/label_build_log.json and documentation/DATA_AND_EXPERIMENTS.md)
 *.csv -text
 *.tif binary

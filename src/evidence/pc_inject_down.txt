@@ -1,0 +1,2 @@
+1) docker stop subsidence-app      (then open http://127.0.0.1:7860 in a browser: the page does not load; open http://127.0.0.1:9090/alerts after 1-2 minutes: SubsidenceAppDown fires)
+2) docker start subsidence-app     (the alert resolves; the feedback database is in a volume, so nothing is lost)
