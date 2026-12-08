@@ -1,8 +1,0 @@
-page load 0.07 s (101 kB of HTML)
-
-| Interaction | Calls | Median (s) | 95th percentile (s) | Max (s) | Handler mean (s) |
-|---|---|---|---|---|---|
-| search a cell by ID (details, probabilities, map redraw) | 40 | 5.61 | 6.17 | 6.43 | 0.29 |
-| look up a cell by latitude/longitude | 40 | 5.48 | 6.27 | 6.94 | 0.18 |
-| switch the map layer | 40 | 5.55 | 5.72 | 5.82 | 0.03 |
-| 'Try the model' (what-if) | 40 | 3.66 | 3.91 | 6.23 | 0.23 |

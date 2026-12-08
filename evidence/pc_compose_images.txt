@@ -1,4 +1,0 @@
-CONTAINER           REPOSITORY                   TAG                 PLATFORM            IMAGE ID            SIZE                CREATED
-grafana             grafana/grafana              latest              linux/amd64         488984b716c0        2.01GB              3 weeks ago
-prometheus          prom/prometheus              latest              linux/amd64         e04987641b57        389MB               2 weeks ago
-subsidence-app      final-check-subsidence-app   latest              linux/amd64         6198a3f45bec        1.07GB              4 days ago

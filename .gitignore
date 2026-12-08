@@ -27,10 +27,6 @@ src/data/insar_study_area.csv
 src/data/insar_points/
 src/data/insar_displacement.tif
 
-# --- Demo video: hosted outside GitHub (see videos/README.md) ---
-videos/*.mp4
-videos/*.mov
-
 # --- OS and editor files ---
 .DS_Store
 Thumbs.db

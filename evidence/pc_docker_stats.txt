@@ -1,4 +1,0 @@
-CONTAINER ID   NAME             CPU %     MEM USAGE / LIMIT     MEM %     NET I/O          BLOCK I/O        PIDS
-1ad5cff31602   grafana          3.93%     702.1MiB / 9.659GiB   7.10%     229MB / 6.01MB   545MB / 769MB    142
-29ce1f21fc90   prometheus       1.34%     40.05MiB / 9.659GiB   0.40%     648kB / 194kB    0B / 659kB       10
-dfb4a9b70f1d   subsidence-app   18.91%    226.4MiB / 9.659GiB   2.29%     199kB / 1.13MB   6.55MB / 647kB   11

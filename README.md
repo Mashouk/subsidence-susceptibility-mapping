@@ -79,7 +79,7 @@ subsidence-susceptibility-mapping/
 | `deployment/` | Containerization: Dockerfile and Docker Compose files, plus the VM guide |
 | `monitoring/` | Prometheus scrape and alert configuration, Grafana data source and dashboard |
 | `documentation/` | The AI system project template completed during the semester, the final report and detailed notes |
-| `videos/` | The demo screencast (hosted outside GitHub; the link is in `videos/README.md`) |
+| `videos/` | The demo screencast, `Rahaman_demo_video.mp4` (3 min 51 s) |
 
 ---
 
@@ -168,18 +168,17 @@ python tests/inject_failure.py drift    # deliberate failures: db_lock, drift or
 
 ## 4. Video demonstration
 
-**Watch the demo:** the link is in [`videos/README.md`](videos/README.md) (the video is hosted outside GitHub
-because of the 100 MB file limit).
+**Watch the demo:** [`videos/Rahaman_demo_video.mp4`](videos/Rahaman_demo_video.mp4) (3 min 51 s, 23 MB). If GitHub does not
+play it in the page, use the download button on that page.
 
-The video, about five minutes long, shows:
+The video shows:
 
-1. **Start-up from a terminal:** `docker compose up --build` in `deployment/`, the three containers starting, and the
-   model being trained in the image build.
-2. **Using it:** looking up cells by click, by ID and by coordinates; reading the prediction, its confidence and the
-   observed class; a what-if change; submitting feedback.
-3. **The backend:** container logs, the raw metrics page, and the feedback entry in the Review tab.
-4. **The metrics:** Prometheus targets and alerts, and the Grafana dashboard picking up the lookups just made.
-5. **Breaking it:** an invalid input, then a deliberate failure (`tests/inject_failure.py`) and the alert that fires.
+1. **Using it:** looking up cells on the map; reading the observed class, the model's prediction, its confidence and the
+   class probabilities; switching map layers; a what-if change to a cell's inputs; the feedback form.
+2. **The metrics:** Prometheus with the app target up and the five alert rules, and the Grafana dashboard picking up the
+   lookups just made.
+3. **The repository:** a walk through the README (recorded just before the December reorganization, so the folder list
+   on screen is the earlier flat layout).
 
 ---
 
@@ -286,7 +285,6 @@ running (`src/evidence/fresh_clone_deployed_tests_2026-12-04.json`).
 | Trained model file | **Not committed, by design.** It is rebuilt deterministically in about 5 seconds on first run and at image build time (`src/models/README.md`), so a stale model can never be served with new data. |
 | Public cloud deployment | **Not used for the evaluation.** The stack ran on my PC with Docker Desktop. `deployment/VM_SETUP.md` describes the same stack on a Linux VM. |
 | User accounts and HTTPS | **Not implemented.** The app holds no personal data. The Review tab is protected by a review code, and on a server only the app port is public. Accounts and HTTPS would be needed before real GSA use. |
-| Demo video in the repository | **Hosted outside GitHub** because of the 100 MB file limit. The link is in `videos/README.md`. |
 
 ---
 
